@@ -1,0 +1,61 @@
+{
+  "goals": [
+    {
+      "id": "40a1i2s1f93mx5tcrwe",
+      "title": "college",
+      "difficulty": 1,
+      "kind": "single",
+      "done": false,
+      "open": true,
+      "children": [
+        {
+          "id": "yntkaavxi1mx5tcyl3",
+          "title": "sdasd",
+          "difficulty": 1,
+          "kind": "single",
+          "done": true,
+          "open": true,
+          "children": [
+            {
+              "id": "ui4t9jxy7oemx5td2as",
+              "title": "asdaswasd",
+              "difficulty": 1,
+              "kind": "single",
+              "done": true,
+              "open": true,
+              "children": []
+            },
+            {
+              "id": "b212aawakhmx5tfvwo",
+              "title": "sad",
+              "difficulty": 1,
+              "kind": "single",
+              "done": true,
+              "open": true,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": "egp63qskkysmx5td5hq",
+          "title": "asdas",
+          "difficulty": 1,
+          "kind": "single",
+          "done": true,
+          "open": true,
+          "children": []
+        },
+        {
+          "id": "ry9oacak9ldmx5tl6ki",
+          "title": "dasd",
+          "difficulty": 1,
+          "kind": "repeated",
+          "done": true,
+          "open": true,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "active": "40a1i2s1f93mx5tcrwe"
+}
